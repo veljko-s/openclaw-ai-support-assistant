@@ -3,6 +3,7 @@
 An independent educational project by **Veljko Stanojevic**, combining 11+ years of remote customer support and fraud detection experience with Linux administration, technical troubleshooting and AI-assisted support operations. Cisco CCST IT Support certified. Inspired by a Relay support role; not an official Relay integration or product.
 
 **Status: Phase 1 (secure infrastructure and recovery) completed 16 December 2026.** Support-ticket automation and blockchain workflows are future phases, not demonstrated features.
+**Version:** [Phase 1 milestone — v0.1.0](https://github.com/veljko-s/openclaw-ai-support-assistant/tree/v0.1.0)
 
 ## What is demonstrated
 - Installed OpenClaw on a dedicated physical RHEL host under an unprivileged account, using a user-local npm prefix.
