@@ -1,0 +1,24 @@
+# Prevent accidental publication of operational state and credentials
+.env
+.env.*
+!.env.example
+.openclaw/
+.npm-global/
+backups/
+private/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.tar
+*.tar.gz
+*.gpg
+*.zip
+*.pem
+*.key
+*.log
+openclaw.json
+auth-profiles.json
+credentials.json
+node_modules/
+__pycache__/

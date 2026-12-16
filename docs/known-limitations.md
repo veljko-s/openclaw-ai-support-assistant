@@ -1,0 +1,12 @@
+# Known limitations
+- Single-operator educational environment; not hostile multitenant production isolation.
+- Deep audit lacked operator.read on probe connection even with successful UI/direct RPC; unpinned Codex package and plugin receipt warning remain.
+- Static reverse proxy warning accepted because no public reverse proxy is used.
+- SELinux enforcing, but no dedicated application confinement policy; service was observed in an unconfined service domain.
+- Service account owns package and state; entire service home is writable, no dedicated backup privilege boundary or restrictive egress allowlist.
+- Installer checksum recorded but not independently authenticated.
+- Memory embeddings disabled after quota issue. Cloud inference requires provider availability and appropriate data governance.
+- Native backup stored Codex log SQLite/WAL/SHM opaque; independent restored structural integrity passed but consistency at snapshot instant unproven.
+- Two machines, no confirmed third/off-site copy, no automated rotation, RTO/RPO or rebuilt-host recovery test. Staged restored credentials not used.
+- Exact-response/behavioral tests are limited; no full prompt-injection, plugin supply-chain or penetration assessment.
+- No production ticket integrations, blockchain API integrations, customer automation or real customer records implemented.
